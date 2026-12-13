@@ -1,0 +1,18 @@
+{
+  "episode_id": "episode_002",
+  "task": "Pick up the red cube and place it in the green bin",
+  "fps": 30.0,
+  "joint_names": [
+    "joint_0",
+    "joint_1",
+    "joint_2",
+    "joint_3",
+    "joint_4",
+    "joint_5",
+    "gripper"
+  ],
+  "camera_names": [
+    "camera_front"
+  ],
+  "duration_s": 4.6
+}

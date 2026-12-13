@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# RoboQA local runtime artifacts
+.roboqa_sessions/
+exports/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+.DS_Store

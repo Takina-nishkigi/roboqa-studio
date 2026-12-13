@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: roboqa-studio
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: ROBOQA_PUBLIC_MODE
+        value: "1"
+      - key: ROBOQA_MAX_UPLOAD_MB
+        value: "50"
+      - key: ROBOQA_MAX_EXTRACT_MB
+        value: "120"
+      - key: ROBOQA_MAX_SESSIONS
+        value: "8"
